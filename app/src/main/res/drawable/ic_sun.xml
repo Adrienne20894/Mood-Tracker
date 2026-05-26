@@ -1,0 +1,17 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+  <!-- Sun core -->
+  <path
+      android:fillColor="#FFD54F"
+      android:pathData="M50,30 A20,20 0 1,1 49.9,30 Z"/>
+  <!-- Radiating spokes or soft aesthetic accents -->
+  <path
+      android:fillColor="#FFB300"
+      android:pathData="M47,5 h6 v15 h-6 z M47,80 h6 v15 h-6 z M5,47 h15 v6 h-15 z M80,47 h15 v6 h-15 z"/>
+  <path
+      android:fillColor="#FFB300"
+      android:pathData="M18.8,14.6 l4.2,4.2 10.6,-10.6 -4.2,-4.2 z M77.0,72.8 l4.2,4.2 10.6,-10.6 -4.2,-4.2 z M8.4,77.0 l10.6,10.6 4.2,-4.2 -10.6,-10.6 z M66.4,18.8 l10.6,10.6 4.2,-4.2 -10.6,-10.6 z"/>
+</vector>

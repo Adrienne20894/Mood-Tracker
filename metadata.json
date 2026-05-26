@@ -1,0 +1,6 @@
+{
+  "name": "Mood Tracker",
+  "description": "A daily mental health mood tracker app with notes, notifications, weekly analytics, and biometrics simulation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
